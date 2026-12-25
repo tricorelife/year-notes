@@ -1,100 +1,93 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Adela 的年终总结</title>
-<meta name="claude:search" content="个人年终总结网页的样子稿：一条从 2008 到 2026 的人生曲线，每年一个点，点开看那一年的总结页；下面有十二生肖照片墙，和一张标出愿望在哪些年份反复出现的表。冰蓝底色配印章红。目前文字、曲线和图片都是占位内容。">
+<html lang="zh-CN" data-c="a"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>长流 · Adela</title>
 <style>
-:root{--ice:#EEF3F6;--paper:#FAFCFD;--ink:#16263B;--soft:#54677A;--line:#C8D5DE;--lake:#2F6C8F;--seal:#BF3B2B;
---song:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;--hei:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color-scheme:light}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}
-body{margin:0;background:var(--ice);color:var(--ink);font:17px/1.9 var(--hei)}
-.w{max-width:1120px;margin:0 auto;padding:0 28px}
-h1,h2,h3,p{margin:0}h1,h2,h3,.yr,.say{font-family:var(--song);font-weight:700;text-wrap:balance}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
-:focus-visible{outline:3px solid var(--lake);outline-offset:4px;border-radius:4px}
-.draft{background:var(--ink);color:#fff;text-align:center;font-size:14px;padding:7px 20px;line-height:1.6}
-header{padding:64px 0 20px}
-header .row{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.2}
-header p{color:var(--soft);margin-top:14px;max-width:32em}
-nav{display:flex;gap:24px;font-size:16px}nav a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}nav a:hover{border-color:var(--seal)}
-.scroll{overflow-x:auto;margin-top:18px}
-#curve{display:block;width:100%;min-width:860px;height:auto}
-#curve .n{cursor:pointer}#curve text{font-family:var(--hei);fill:var(--soft);font-size:15px}
-#curve .n circle.d{fill:var(--paper);stroke:var(--lake);stroke-width:3;transition:r .2s}
-#curve .n:hover circle.d{r:9}#curve .on circle.d{fill:var(--seal);stroke:var(--seal);r:11}#curve .on text{fill:var(--ink);font-weight:700}
-.hint{font-size:14px;color:var(--soft)}
-#read{background:var(--paper);margin-top:36px;padding:72px 0 80px}
-.page{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:64px;align-items:start}
-.pic{position:sticky;top:24px}.pic svg{display:block;width:100%;height:auto;border-radius:6px}
-.pic small{display:block;margin-top:10px;font-size:14px;color:var(--soft)}
-.top{display:flex;align-items:center;gap:20px}.yr{font-size:84px;line-height:1;font-variant-numeric:lining-nums}
-.stamp{width:54px;height:54px;background:var(--seal);color:#fff;font:700 32px/54px var(--song);text-align:center;border-radius:7px;transform:rotate(-4deg)}
-.page h2{font-size:30px;line-height:1.45;margin:26px 0 20px}
-.say{font-size:21px;line-height:1.75;color:var(--lake);margin-bottom:24px}
-.txt p+p{margin-top:1em}.txt{max-width:34em}
-.pn{display:flex;justify-content:space-between;margin-top:52px;border-top:1px solid var(--line);padding-top:20px}
-.pn button{padding:6px 0;font-size:17px}.pn button:hover{color:var(--seal)}.pn button:disabled{opacity:.3;cursor:default}
-section.s{padding:84px 0 0}.s h2{font-size:clamp(28px,4vw,40px);line-height:1.35}.s>.w>p{color:var(--soft);margin-top:10px;max-width:36em}
-.wall{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:34px}
-.wall button{text-align:left;display:block}.wall svg{display:block;width:100%;height:auto;border-radius:6px;transition:transform .25s}.wall button:hover svg{transform:translateY(-5px)}
-.wall span{display:flex;justify-content:space-between;font-size:15px;margin-top:7px}.wall b{font-family:var(--song);color:var(--seal)}
-.wish{margin-top:30px;min-width:860px}.wish .r{display:grid;grid-template-columns:230px repeat(19,1fr);align-items:center;border-top:1px solid var(--line);padding:16px 0}
-.wish .r:last-child{border-bottom:1px solid var(--line)}.wish .h{padding:8px 0;border:0;font-size:13px;color:var(--soft);text-align:center}
-.wish strong{font:700 20px/1.5 var(--song);text-align:left}
-.wish i{display:block;width:4px;height:4px;border-radius:50%;background:var(--line);margin:auto}
-.wish button{width:16px;height:16px;border-radius:50%;background:var(--seal);margin:auto}.wish button:hover{background:var(--ink)}
-footer{padding:90px 0 60px;color:var(--soft);font-size:15px}
-@media(max-width:820px){.w{padding:0 20px}header{padding-top:40px}nav{flex-wrap:wrap;gap:10px 20px}.page{grid-template-columns:minmax(0,1fr);gap:32px}.pic{position:static}#read{padding:44px 0}.yr{font-size:66px}.wall{grid-template-columns:repeat(3,1fr);gap:12px}section.s{padding-top:60px}}
+/* 三套颜色，只改这里 */
+:root{--deep:#0E0E12;--on:#fff;--glow:#FFA3AE;--pink:#FFC6CB;--hot:#C22F50;--pale:#F0F0F2;--ink:#141418;--soft:#5A5A63;--line:#D3D3D8;--sil:#A2A2AC;
+--song:"Songti SC","STSong","Source Han Serif SC","Noto Serif SC","STZhongsong",serif;--hei:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color-scheme:light}
+[data-c=b]{--deep:#0E0E12;--glow:#fff;--pink:#DADADF;--hot:#141418}
+[data-c=c]{--deep:#14224A;--glow:#F0B9CA;--pink:#EDB9C9;--hot:#B81F56;--pale:#E5ECF6;--ink:#14203F;--soft:#56617C;--line:#C9D1DF;--sil:#A9B6CF}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font:17px/1.85 var(--hei);overflow-x:clip}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3,.q{font-family:var(--song);font-weight:700;line-height:1.35;text-wrap:balance}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.w{max-width:1200px;margin:0 auto;padding:0 32px}section{padding:104px 0}h2{font-size:clamp(30px,4.4vw,50px)}.lead{color:var(--soft);margin-top:12px;max-width:34em}
+.hero{background:var(--deep);color:var(--on);position:relative;min-height:min(100vh,860px);display:flex;flex-direction:column;padding:0;overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}.hero .w{position:relative;width:100%}
+nav{display:flex;justify-content:space-between;gap:20px;padding:26px 0;flex-wrap:wrap}nav div{display:flex;gap:26px;flex-wrap:wrap}nav a{color:inherit;text-decoration:none;font-size:16px}nav a:hover{color:var(--glow)}nav b{font:700 22px/1.4 var(--song)}
+.hi{padding-top:7vh}h1{font-size:clamp(72px,14vw,176px);line-height:1}.hi .q{font-size:clamp(23px,3vw,36px);margin-top:26px;color:var(--glow)}
+.pick{margin-top:auto;padding-top:24px;padding-bottom:30px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:15px}.pick button{border:1px solid currentColor;border-radius:99px;padding:8px 18px}.pick .on{background:var(--on);color:var(--deep);border-color:var(--on)}
+.now{padding:44px 0;border-bottom:1px solid var(--line)}.now .w{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}.now h3{font-size:21px;color:var(--hot)}.now p{color:var(--ink)}
+.faces{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;margin-top:44px}
+.f{position:relative;height:330px;border-radius:10px;overflow:hidden;text-align:left;display:flex;flex-direction:column;justify-content:flex-end;padding:24px}
+.f svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .6s}.f:hover svg{transform:scale(1.05)}.f h3,.f p{position:relative}.f h3{font-size:29px}.f p{font-size:16px;line-height:1.6}
+.d{background:var(--deep);color:var(--on)}.d::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,var(--deep) 75%)}.d h3,.d p{z-index:1}.p{background:var(--pink);color:var(--ink)}.l{background:var(--pale);color:var(--ink)}
+.talk{background:var(--pale)}.talk .g{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;margin-top:36px}.talk .q{font-size:clamp(34px,5.4vw,66px)}.talk #mt{font-size:19px;margin-top:20px}.talk svg{width:100%;height:auto;max-height:400px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}.tabs button{padding:9px 20px;border-radius:99px;border:1px solid var(--ink)}.tabs .on{background:var(--ink);color:#fff}
+.scroll{overflow-x:auto}#cv{display:block;width:100%;min-width:900px;margin-top:20px}#cv text{font:15px var(--hei);fill:var(--soft)}#cv g{cursor:pointer}#cv .on text{fill:var(--hot);font-weight:700}#cv circle{fill:#fff;stroke:var(--ink);stroke-width:2.5}#cv .on circle{fill:var(--hot);stroke:var(--hot);r:11}
+.yr{display:grid;grid-template-columns:300px 1fr;gap:52px;align-items:center;margin-top:26px}.yr svg{width:100%;border-radius:10px;display:block}.yr .n{font:700 76px/1 var(--song)}.yr .q{font-size:clamp(23px,2.8vw,34px);margin:16px 0}
+details summary{cursor:pointer;color:var(--hot)}details p{max-width:36em;margin-top:10px}
+.zo{background:var(--deep);color:var(--on)}.zo .lead{color:inherit;opacity:.8}.zg{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:40px}.zg svg{width:100%;display:block;border-radius:8px}.zg span{font-size:15px}
+.wk{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:26px;margin-top:40px}.wk figure>div{height:250px;border-radius:10px;overflow:hidden}.wk svg{width:100%;height:100%;display:block}.wk h3{font-size:22px;margin-top:16px}.wk p{color:var(--soft);font-size:16px}
+.love{background:var(--pale);padding-bottom:110px}.strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px max(32px,calc((100vw - 1200px)/2 + 32px)) 12px}.strip figure{flex:0 0 250px;scroll-snap-align:center}.strip figure:nth-child(even){margin-top:46px}.strip svg{display:block;width:100%;border-radius:10px}.strip h3{font-size:22px;margin-top:12px}
+.snd{background:var(--deep);color:var(--on)}.snd .g{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:center}.snd .lead{color:inherit;opacity:.8}.go{background:var(--glow);color:var(--deep);border-radius:99px;padding:12px 28px;margin-top:26px;font-weight:600}.keys{display:flex;align-items:flex-end;height:230px;gap:8px}.keys i{flex:1;background:var(--sil);border-radius:5px 5px 0 0;transition:background .2s,transform .2s;transform-origin:bottom}.keys .on{background:var(--glow);transform:scaleY(1.08)}
+footer{background:var(--pink);padding:88px 0 60px}footer .box{background:#fff;border-radius:10px;padding:22px 26px;margin-top:28px;max-width:620px;color:var(--soft)}footer small{display:block;margin-top:56px;font-size:14px}
+.k{fill:var(--ink)}.h{fill:var(--hot)}.pk{fill:var(--pink)}.pa{fill:var(--pale)}.dp{fill:var(--deep)}.gl{fill:var(--glow)}.si{fill:var(--sil)}.wh{fill:#fff}
+.ls{fill:none;stroke:currentColor;stroke-width:2}.lh{fill:none;stroke:var(--hot);stroke-width:3.5;stroke-linecap:round}.lg{fill:none;stroke:var(--glow);stroke-width:2.5;stroke-linecap:round}
+@media(max-width:860px){.w{padding:0 20px}section{padding:68px 0}.now .w{grid-template-columns:1fr 1fr}.faces{grid-template-columns:1fr 1fr;gap:12px}.f{grid-column:auto!important;height:250px;padding:16px}.f h3{font-size:23px}.talk .g,.yr,.snd .g,.wk{grid-template-columns:minmax(0,1fr);gap:30px}.zg{grid-template-columns:repeat(3,1fr)}.strip{padding-left:20px;padding-right:20px}.yr svg{max-width:280px}.hero{min-height:720px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
-<div class="draft">样子稿：文字、曲线高低、图片都是占位，等你的原文和照片来换</div>
-<header id="top"><div class="w"><div class="row"><div><h1>Adela 的年终总结</h1><p>从 2008 年写到 2026 年，每年一篇。点曲线上的任意一年，打开那一年的自己。</p></div>
-<nav aria-label="页面导航"><a href="#read">每一年</a><a href="#wall">生肖墙</a><a href="#same">一直没变的我</a></nav></div>
-<div class="scroll"><svg id="curve" viewBox="0 0 1120 330" role="group" aria-label="人生曲线，每年一个点"></svg></div></div></header>
-<main>
-<div id="read"><div class="w"><article class="page" aria-live="polite"><div class="pic" id="pic"></div><div>
-<div class="top"><span class="yr" id="yr"></span><span class="stamp" id="st"></span></div>
-<h2 id="tt"></h2><p class="say" id="say"></p><div class="txt" id="txt"></div></div></article>
-<div class="pn"><button id="prev"></button><button id="next"></button></div></div></div>
-<section class="s" id="wall"><div class="w"><h2>十二生肖墙</h2><p>每年元旦一张自拍，和当年的属相拼在一起。这里先按 2016 年开始排，点一张就回到那一年。</p><div class="wall" id="tiles"></div></div></section>
-<section class="s" id="same"><div class="w"><h2>一直没变的我</h2><p>哪些愿望，隔几年就会再写一次？红点是写到它的那一年，点开看原话。</p><div class="scroll"><div class="wish" id="wish"></div></div></div></section>
-</main>
-<footer><div class="w">原文一字不改。照片原样使用。</div></footer>
-<script>
-/* ===== 以后只改这里：每年的标题、一句话、正文、曲线高低 ===== */
-const Z='鼠牛虎兔龙蛇马羊猴鸡狗猪';
-const LEVEL=[1,1.6,2.4,1.4,-.6,-1.8,-.4,1.2,2.6,2,.4,1.5,-.8,.3,1.9,3,2.2,2.6,1.2];
-const SPECIAL={
-2008:{t:'第一篇，还在找',s:'“原文找到以后，第一句话放在这里。”',p:['2008 年的原文暂时没有找到，可能留在当年的校内网。','如果最后找不到，这里会放一篇今天写的《回忆 2008》，并注明是后来写的。']},
-2009:{t:'第二篇，也在找',s:'“原文找到以后，第一句话放在这里。”',p:['2009 年的原文暂时没有找到。','找到之前，这一页先留着位置。']},
-2026:{t:'等 1 月 1 日亲笔写',s:'“这一年，我成为了一个____的人。”',p:['这一页留给 2027 年元旦那天的你。','正文下面可以接上那条 2026 年的连续心跳曲线。']}};
-const WISH=[['愿望 A（用你的原话）',[2008,2011,2015,2019,2023,2026]],['愿望 B（用你的原话）',[2010,2013,2014,2020,2025,2026]],['愿望 C（用你的原话）',[2009,2016,2017,2022,2026]]];
-/* ===== 改到这里为止 ===== */
-const Y=[...Array(19)].map((_,i)=>{const y=2008+i,d=SPECIAL[y]||{t:`${y} 年总结的标题`,s:'“从那一年的原文里，挑一句最像你的话。”',p:[`这里放你 ${y} 年写的原文，一字不改。那一年去了哪里，遇见了谁，为什么高兴，为什么难过，都照当时的样子留下来。`,'第二段占位文字。文章长也没有关系，这一栏会跟着变长。','最后一段占位文字。很多人会在这里写下一年的愿望，把它们连起来，就是最下面那一栏。']};return{y,z:Z[(y-2008)%12],v:LEVEL[i],...d}});
-const $=i=>document.getElementById(i);
-const P=[['#20344F','#8FA9BF','#E9C9A5'],['#3B6E8F','#BFD9E4','#F7F2E4'],['#5B4B72','#D59A93','#F8DDB6'],['#17324A','#3E7C8C','#BFE0D6'],['#7A93A8','#D7E3EA','#FFFFFF'],['#2B3E63','#7C83B4','#F1B9A6']];
-function scene(y,w,h){let s=y*7919%2147483647;const r=()=>(s=s*48271%2147483647)/2147483647;for(let i=0;i<5;i++)r();
- const p=P[(y*5+(y>>2))%6],id='g'+y+w+Math.random().toString(36).slice(2,6);let o=`<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${p[0]}"/><stop offset=".6" stop-color="${p[1]}"/><stop offset="1" stop-color="${p[2]}"/></linearGradient></defs><rect width="${w}" height="${h}" fill="url(#${id})"/>`;
- for(let i=0;i<46;i++)o+=`<circle cx="${(r()*w).toFixed(1)}" cy="${(r()*h*.5).toFixed(1)}" r="${(.5+r()*1.5).toFixed(1)}" fill="#fff" opacity="${(.25+r()*.6).toFixed(2)}"/>`;
- o+=`<circle cx="${(w*(.2+r()*.6)).toFixed(0)}" cy="${(h*(.2+r()*.2)).toFixed(0)}" r="${(w*.055).toFixed(0)}" fill="#FFF6E3" opacity=".92"/>`;
- for(let k=0;k<4;k++){let b=h*(.52+k*.12),a=h*(.15-k*.025),d=`M0,${h} L0,${b.toFixed(0)}`;const n=7+k*2;for(let i=0;i<=n;i++)d+=` L${(w*i/n).toFixed(0)},${(b-(i%2?1:-.2)*a*(.45+r()*.75)).toFixed(0)}`;o+=`<path d="${d} L${w},${h} Z" fill="${['#7F9DB3','#567A94','#33566F','#16263B'][k]}" opacity="${[.6,.75,.88,1][k]}"/>`}
- return o}
-function art(y,z,w,h){if(y<2016)return`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${y} 年占位风景图">${scene(y,w,h)}</svg>`;
- const m=w*.62,c=m/2;return`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${y} 年自拍与${z}的拼图占位"><svg width="${m}" height="${h}" viewBox="0 0 ${m} ${h}">${scene(y,m,h)}<g fill="#F4E9DF"><circle cx="${c}" cy="${h-m*.64}" r="${m*.18}"/><path d="M${c-m*.36},${h} C${c-m*.34},${h-m*.56} ${c+m*.34},${h-m*.56} ${c+m*.36},${h} Z"/></g></svg><rect x="${m}" width="${w-m}" height="${h}" fill="#BF3B2B"/><text x="${m+(w-m)/2}" y="${h/2}" text-anchor="middle" dominant-baseline="central" font-family="Songti SC,STSong,SimSun,serif" font-weight="700" font-size="${w*.27}" fill="#FFF3E6">${z}</text></svg>`}
-const cx=i=>40+i*1040/18,cy=v=>150-v*36,pt=Y.map((d,i)=>[cx(i),cy(d.v)]);
-let dd=`M${pt[0]}`;for(let i=0;i<18;i++){const a=pt[Math.max(0,i-1)],b=pt[i],c=pt[i+1],e=pt[Math.min(18,i+2)];dd+=` C${b[0]+(c[0]-a[0])/6},${b[1]+(c[1]-a[1])/6} ${c[0]-(e[0]-b[0])/6},${c[1]-(e[1]-b[1])/6} ${c}`}
-$('curve').innerHTML=`<line x1="40" x2="1080" y1="150" y2="150" stroke="#C8D5DE"/><path d="${dd}" fill="none" stroke="#2F6C8F" stroke-width="4" stroke-linecap="round"/>`+Y.map((d,i)=>`<g class="n" id="n${d.y}" tabindex="0" role="button" aria-label="打开 ${d.y} 年"><rect x="${cx(i)-28}" y="10" width="56" height="310" fill="transparent"/><circle class="d" cx="${cx(i)}" cy="${cy(d.v)}" r="7"/><text x="${cx(i)}" y="278" text-anchor="middle">${d.y}</text><text x="${cx(i)}" y="304" text-anchor="middle">${d.z}</text></g>`).join('');
-let cur=2016;
-function show(y,go){if(y<2008||y>2026)return;cur=y;const d=Y[y-2008];document.querySelectorAll('#curve .n').forEach(n=>{const on=n.id==='n'+y;n.classList.toggle('on',on);n.setAttribute('aria-pressed',on)});
- $('yr').textContent=y;$('st').textContent=d.z;$('tt').textContent=d.t;$('say').textContent=d.s;$('txt').innerHTML=d.p.map(x=>`<p>${x}</p>`).join('');
- $('pic').innerHTML=art(y,d.z,560,640)+`<small>${y<2016?'占位风景图，可以换成那一年的照片':'占位图：左边放元旦自拍，右边放当年属相'}</small>`;
- $('prev').textContent=y>2008?`← ${y-1}`:'最早的一年';$('prev').disabled=y===2008;$('next').textContent=y<2026?`${y+1} →`:'最近的一年';$('next').disabled=y===2026;
- if(go){try{history.replaceState(null,'','#'+y)}catch(e){}$('read').scrollIntoView()}}
-document.querySelectorAll('#curve .n').forEach(n=>{const f=()=>show(+n.id.slice(1),1);n.onclick=f;n.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}}});
-$('prev').onclick=()=>show(cur-1,1);$('next').onclick=()=>show(cur+1,1);
-addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
-$('tiles').innerHTML=[...Array(12)].map((_,i)=>{const y=2016+i,z=Z[(y-2008)%12];return`<button data-y="${y}" ${y>2026?'disabled style="cursor:default"':''}>${art(y,z,300,300)}<span>${y}${y>2026?'，元旦拍':''}<b>${z}</b></span></button>`}).join('');
-$('wish').innerHTML=`<div class="r h"><span></span>${Y.map(d=>`<span>${String(d.y).slice(2)}</span>`).join('')}</div>`+WISH.map(([n,a])=>`<div class="r"><strong>${n}</strong>${Y.map(d=>a.includes(d.y)?`<button data-y="${d.y}" aria-label="${n}，${d.y} 年"></button>`:'<i></i>').join('')}</div>`).join('');
-document.querySelectorAll('[data-y]').forEach(b=>b.onclick=()=>show(+b.dataset.y,1));
-const h0=+location.hash.slice(1);show(h0>=2008&&h0<=2026?h0:2016);
-</script></body></html>
+<section class="hero" id="top"><canvas id="ca" aria-hidden="true"></canvas><div class="w"><nav aria-label="导航"><b>Adela</b><div><a href="#faces">我的几面</a><a href="#talk">我这样想</a><a href="#time">时间</a><a href="#work">我做的</a><a href="#love">我爱的</a></div></nav></div>
+<div class="w hi"><h1>长流</h1><p class="q">Still, flowing.<br>每年，往前流一段。</p></div>
+<div class="w pick"><span>样子稿，内容都是占位。换个颜色看看：</span><button data-k="a" class="on">黑白，加一点体温</button><button data-k="b">只有黑白</button><button data-k="c">藏蓝和粉</button></div></section>
+<section class="now"><div class="w"><div><h3>此刻在想</h3><p>一个还没想通的问题</p></div><div><h3>此刻在学</h3><p>最近新学的一样东西</p></div><div><h3>此刻在读</h3><p>一本书，和一句感受</p></div><div><h3>此刻在听</h3><p>最近单曲循环的一首</p></div></div></section>
+<section id="faces"><div class="w"><h2>一个人，好几面</h2><p class="lead">每一面只放一张图和一句话。</p><div class="faces" id="fs"></div></div></section>
+<section class="talk" id="talk"><div class="w"><h2>我这样理解世界</h2><div class="tabs" id="tb" style="margin-top:20px"></div><div class="g"><div aria-live="polite"><p class="q" id="mq" style="margin:0"></p><p id="mt"></p></div><svg id="ms" viewBox="0 0 440 380" aria-hidden="true"></svg></div></div></section>
+<section class="time" id="time"><div class="w"><h2>一年，只留一句话</h2><p class="lead">点一年，先看到当年的一句话和一张照片。想多看的人，再展开原文。</p><div class="scroll"><svg id="cv" viewBox="0 0 1140 280" role="group" aria-label="每年一个点的曲线"></svg></div>
+<div class="yr"><div id="yp"></div><div aria-live="polite"><div class="n" id="yn"></div><p class="q" id="yq"></p><details><summary>展开那一年的原文</summary><p>原文放在这里，默认收起来。</p></details></div></div></div></section>
+<section class="zo"><div class="w"><h2>十二个元旦</h2><p class="lead">每年元旦一张自拍，和当年的属相拼在一起。</p><div class="zg" id="zg"></div></div></section>
+<section id="work"><div class="w"><h2>我做的东西</h2><p class="lead">一张图、一篇文章、一段视频都算。每样配一句“为什么做它”。</p><div class="wk" id="wk"></div></div></section>
+<section class="love" id="love"><div class="w"><h2>让我心动的</h2><p class="lead">以后换成你自己拍的照片。</p></div><div class="strip" id="st" tabindex="0" aria-label="横向滑动的图片"></div></section>
+<section class="snd"><div class="w g"><div><h2>十二个月，十二个音</h2><p class="lead">一年的起伏变成一段旋律。这里先放一段示意，以后换成你弹的琴，或者你的声音。</p><button class="go" id="pl">听一听</button></div><div class="keys" id="ks" aria-hidden="true"></div></div></section>
+<footer><div class="w"><h2>路过的话，留一句吧</h2><div class="box">留言框的位置，正式版再接通。</div><small>样子稿第二版。图案都是画的占位图。</small></div></footer>
+<script>{
+const $=i=>document.getElementById(i),R=n=>[...Array(n).keys()];
+/* ===== 内容只改这里 ===== */
+const FACES=[
+['冒险家','爬过的一座山，一句话','d',5,`<path class="si" opacity=".35" d="M0,250 L120,90 L210,190 L300,60 L500,270 V400 H0Z"/><path class="si" opacity=".6" d="M0,300 L160,170 L260,260 L380,150 L500,290 V400 H0Z"/><path class="lg" d="M150,300 L215,235 L262,195 L300,62"/><circle class="gl" cx="300" cy="60" r="8"/>`],
+['艺术家','钢琴、芭蕾、花滑，一句话','p',4,`<g class="wh">${R(9).map(i=>`<rect x="${i*56}" y="0" width="53" height="190"/>`).join('')}</g><g class="k">${[0,1,3,4,5,7].map(i=>`<rect x="${i*56+38}" y="0" width="34" height="118"/>`).join('')}</g><path class="lh" d="M20,235 C130,60 210,330 320,170 S450,90 490,200"/>`],
+['观察者','镜头后面的你，一句话','l',3,`<g transform="translate(250,150)">${R(6).map(i=>`<path class="${i%2?'k':'si'}" opacity=".9" transform="rotate(${i*60})" d="M0,-112 A112,112 0 0 1 97,-56 L36,20 L-22,-38Z"/>`).join('')}<circle class="pa" r="34"/></g>`],
+['研究者','问到底的一件事','l',3,`<g class="ls" transform="translate(250,140)" stroke-linejoin="round"><path class="wh" d="M-100,-20 L-55,-75 H55 L100,-20 L0,100Z"/><path d="M-100,-20 L-55,-75 H55 L100,-20 L0,100Z M-100,-20 H100 M-55,-75 L-35,-20 L0,100 L35,-20 L55,-75 M-35,-20 L0,-75 L35,-20"/></g>`],
+['台上的我','最享受的一次演讲','d',5,`<path class="gl" opacity=".22" d="M250,-20 L80,330 H420Z"/><path class="gl" opacity=".3" d="M250,-20 L160,330 H340Z"/><ellipse class="gl" opacity=".55" cx="250" cy="250" rx="110" ry="20"/><circle class="wh" cx="250" cy="150" r="17"/><path class="wh" d="M226,250 C226,150 274,150 274,250Z"/>`],
+['温柔的我','被谁照亮过，又照亮过谁','p',4,`<g class="ls" style="stroke:var(--hot)">${R(7).map(i=>`<ellipse cx="250" cy="145" rx="${24+i*36}" ry="${9+i*15}" opacity="${1-i*.12}"/>`).join('')}</g><circle class="h" cx="250" cy="145" r="7"/>`]];
+const TALK=[
+['冰化成水','没有变化的日子，是冰在融化。','热量一直在进去，温度却停着不动。看不见的那一段，正在变成另一种样子。',`<path class="ls" d="M40,20 V340 H420"/><path d="M50,320 L130,225 H235 L310,120 H375 L410,60" fill="none" stroke="var(--hot)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>`],
+['年轮','窄的那几圈，也是树的一部分。','顺利的年份长得宽，艰难的年份长得窄，树不会把哪一圈抹掉。',[20,38,54,62,84,106,113,120,140,164,176].map((r,i)=>`<ellipse cx="220" cy="190" rx="${r+6}" ry="${r}" fill="none" stroke="var(--${[3,6,7].includes(i)?'hot':'ink'})" stroke-width="3"/>`).join('')],
+['螺旋','同一道题又来了，这次站得更高。','看起来在转圈，其实每一圈都比上一圈高。',`<path fill="none" stroke="var(--ink)" stroke-width="4" d="M${R(401).map(k=>{const a=k/400*8*Math.PI,r=55+k*.27;return(220+r*Math.cos(a)).toFixed(1)+','+(345-k*.76+r*.26*Math.sin(a)).toFixed(1)}).join('L')}"/>`],
+['催化剂','有的人不替你走路，却让山变矮。','起点和终点都没变，变的是翻过去要用的力气。',`<path class="ls" stroke-dasharray="3 10" stroke-linecap="round" style="stroke-width:4" d="M20,240 C120,240 130,30 200,30 S290,320 420,320"/><path fill="none" stroke="var(--hot)" stroke-width="6" stroke-linecap="round" d="M20,240 C120,240 140,160 200,160 S290,320 420,320"/>`]];
+const LEVEL=[1,1.6,2.4,1.4,-.6,-1.8,-.4,1.2,2.6,2,.4,1.5,-.8,.3,1.9,3,2.2,2.6,1.2],QUOTE={2008:'这一年的原文还在找。',2026:'等 1 月 1 日，亲笔写下这一句。'};
+const WORK=[['一张图解','为什么做它，一句话'],['一篇文章','为什么写它，一句话'],['一段视频','为什么拍它，一句话']];
+const LOVE=['星空','雪山','冰面','琴键','海底','舞鞋'];
+/* ===== 改到这里 ===== */
+$('fs').innerHTML=FACES.map(([t,s,c,n,g])=>`<div class="f ${c}" style="grid-column:span ${n}"><svg viewBox="0 0 500 400" preserveAspectRatio="xMidYMin slice" aria-hidden="true">${g}</svg><h3>${t}</h3><p>${s}</p></div>`).join('');
+const talk=i=>{const m=TALK[i];$('mq').textContent=m[1];$('mt').textContent=m[2];$('ms').innerHTML=m[3];[...$('tb').children].forEach((b,j)=>{b.classList.toggle('on',i===j);b.setAttribute('aria-pressed',i===j)})};
+$('tb').innerHTML=TALK.map(m=>`<button>${m[0]}</button>`).join('');[...$('tb').children].forEach((b,i)=>b.onclick=()=>talk(i));talk(0);
+const Z='鼠牛虎兔龙蛇马羊猴鸡狗猪',z=y=>Z[(y-2008)%12];
+const tile=(y,h=300)=>{const c=[['dp','gl','wh'],['pk','k','k'],['pa','h','k']][y%3],[bg,,]=c,sk=['var(--glow)','var(--hot)','var(--hot)'][y%3];return`<svg viewBox="0 0 300 ${h}" role="img" aria-label="${y} 年${z(y)}年照片占位"><rect width="300" height="${h}" class="${bg}"/><rect width="300" height="${h}" fill="none" stroke="var(--sil)" stroke-opacity=".5" stroke-width="2"/><text x="205" y="${h*.42}" font-size="150" font-weight="700" font-family="Songti SC,STSong,serif" text-anchor="middle" dominant-baseline="central" fill="${sk}">${z(y)}</text><g class="si"><circle cx="98" cy="${h-122}" r="36"/><path d="M28,${h} C32,${h-104} 164,${h-104} 168,${h}Z"/></g></svg>`};
+const X=i=>40+i*1060/18,Yy=v=>130-v*32,P=LEVEL.map((v,i)=>[X(i),Yy(v)]);let dd='M'+P[0];for(let i=0;i<18;i++){const a=P[Math.max(0,i-1)],b=P[i],c=P[i+1],e=P[Math.min(18,i+2)];dd+=`C${b[0]+(c[0]-a[0])/6},${b[1]+(c[1]-a[1])/6} ${c[0]-(e[0]-b[0])/6},${c[1]-(e[1]-b[1])/6} ${c}`}
+$('cv').innerHTML=`<path class="ls" d="${dd}" style="stroke-width:3.5"/>`+LEVEL.map((v,i)=>`<g tabindex="0" role="button" aria-label="${2008+i} 年"><rect x="${X(i)-28}" width="56" height="270" fill="transparent"/><circle cx="${X(i)}" cy="${Yy(v)}" r="7"/><text x="${X(i)}" y="248" text-anchor="middle">${2008+i}</text></g>`).join('');
+const gs=[...document.querySelectorAll('#cv g')],year=y=>{gs.forEach((g,i)=>g.classList.toggle('on',2008+i===y));$('yn').textContent=y;$('yq').textContent=QUOTE[y]||'从那一年的原文里，挑一句最像你的话。';$('yp').innerHTML=tile(y,340)};
+gs.forEach((g,i)=>{g.onclick=()=>year(2008+i);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();year(2008+i)}}});year(2016);
+$('zg').innerHTML=R(12).map(i=>`<div>${tile(2016+i)}<span>${2016+i}${i===11?'，元旦拍':''}</span></div>`).join('');
+const pics=[`<rect width="600" height="300" class="pa"/>${R(5).map(i=>`<rect x="${70+i*96}" y="${190-i*26}" width="70" height="${70+i*26}" class="${i===4?'h':'k'}" opacity="${i===4?1:.35+i*.15}"/>`).join('')}`,`<rect width="600" height="300" class="si"/><g class="wh"><rect x="170" y="40" width="260" height="300"/></g><g class="k"><rect x="200" y="76" width="150" height="16"/>${R(6).map(i=>`<rect x="200" y="${120+i*24}" width="${i%3===2?130:200}" height="5" opacity=".45"/>`).join('')}</g>`,`<rect width="600" height="300" class="dp"/><circle cx="300" cy="150" r="58" class="wh"/><path class="dp" d="M282,120 L330,150 L282,180Z"/>`];
+$('wk').innerHTML=WORK.map((a,i)=>`<figure><div><svg viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${pics[i]}</svg></div><h3>${a[0]}</h3><p>${a[1]}</p></figure>`).join('');
+let s=7;const r=()=>(s=s*48271%2147483647)/2147483647;
+const art=[`<rect width="250" height="330" class="dp"/>${R(70).map(()=>`<circle cx="${r()*250|0}" cy="${r()*330|0}" r="${(.6+r()*2).toFixed(1)}" class="gl" opacity="${(.3+r()*.7).toFixed(2)}"/>`).join('')}`,`<rect width="250" height="330" class="pk"/><path class="wh" d="M0,240 L80,110 L125,180 L175,80 L250,210 V330 H0Z"/><path class="si" d="M175,80 L250,210 V330 H150Z M80,110 L125,180 L100,330 H60Z" opacity=".55"/>`,`<rect width="250" height="330" class="wh"/><g class="ls" style="stroke:var(--sil)"><path d="M-10,70 C120,10 240,140 120,200 S20,320 260,290"/><path d="M-10,110 C140,60 190,160 90,190 S90,350 260,250"/></g><path class="lh" d="M125,165 m-44,0 a44,44 0 1 1 44,44 a30,30 0 1 1 30,-30"/>`,`<rect width="250" height="330" class="wh"/>${R(6).map(i=>`<rect x="${i*42}" width="1.5" height="330" class="k" opacity=".4"/>`).join('')}<g class="k"><rect x="28" width="27" height="205"/><rect x="70" width="27" height="205"/><rect x="154" width="27" height="205"/><rect x="196" width="27" height="205"/></g>`,`<rect width="250" height="330" class="dp"/>${R(7).map(i=>`<path d="M${20+i*35},330 C${10+i*35},${260-i%3*30} ${45+i*30},${230-i%2*50} ${22+i*36},${170-i%3*36}" fill="none" stroke="var(--${i%2?'glow':'sil'})" stroke-width="${9+i%3*4}" stroke-linecap="round"/>`).join('')}`,`<rect width="250" height="330" class="pk"/><path class="h" d="M105,40 C150,60 160,190 138,290 C134,308 118,308 114,290 C92,190 80,90 105,40Z" opacity=".9"/><path class="lh" style="stroke:var(--ink)" d="M88,95 C120,130 145,140 152,130 M92,160 C120,120 140,110 150,95"/>`];
+$('st').innerHTML=LOVE.map((n,i)=>`<figure><svg viewBox="0 0 250 330" aria-hidden="true">${art[i]}</svg><h3>${n}</h3></figure>`).join('');
+const N=[4,3,5,5,2,0,9,3,6,1,4,7],F=[262,294,330,392,440,523,587,659,784,880];$('ks').innerHTML=N.map(n=>`<i style="height:${18+n*9}%"></i>`).join('');
+let ac;$('pl').onclick=()=>{ac=ac||new(window.AudioContext||webkitAudioContext)();ac.resume();$('pl').disabled=true;N.forEach((n,i)=>{const t=ac.currentTime+.1+i*.42;[1,2,3].forEach(h=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=F[n]*h;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.16/h/h,t+.012);g.gain.exponentialRampToValueAtTime(.0004,t+1.5);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+1.6)});setTimeout(()=>{[...$('ks').children].forEach((k,j)=>k.classList.toggle('on',j===i))},100+i*420)});setTimeout(()=>{[...$('ks').children].forEach(k=>k.classList.remove('on'));$('pl').disabled=false},5400)};
+const ca=$('ca'),cx=ca.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;let T=2,mx=.6,vis=true;
+const draw=()=>{const w=ca.clientWidth,h=ca.clientHeight,q=Math.min(devicePixelRatio||1,2);if(ca.width!==(w*q|0)||ca.height!==(h*q|0)){ca.width=w*q|0;ca.height=h*q|0}cx.setTransform(q,0,0,q,0,0);cx.clearRect(0,0,w,h);const c=getComputedStyle(document.documentElement),a=c.getPropertyValue('--glow'),b=c.getPropertyValue('--sil');
+for(let i=0;i<44;i++){const u=i/43;cx.beginPath();for(let x=0;x<=w+12;x+=12){const p=x/w,e=.12+.88*Math.pow(Math.sin(Math.PI*Math.min(1,p*.8+.15)),2),y=h*.62+Math.sin(p*4.2+T*.35+u*1.9)*h*.17*e+Math.sin(p*7.5-T*.25+u*3.4)*h*.075*e+(u-.5)*h*.34*Math.sin(p*3+T*.2+mx);x?cx.lineTo(x,y):cx.moveTo(x,y)}cx.strokeStyle=u<.6?a:b;cx.globalAlpha=.16+.6*Math.abs(u-.45);cx.lineWidth=1.3;cx.stroke()}cx.globalAlpha=1};
+const loop=()=>{if(vis){T+=.016;draw()}requestAnimationFrame(loop)};draw();addEventListener('resize',draw);if(!still){new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(ca);$('top').onpointermove=e=>mx=.6+(e.clientX/innerWidth-.5)*.8;loop()}
+const ps=[...document.querySelectorAll('[data-k]')],col=k=>{document.documentElement.dataset.c=k;ps.forEach(b=>b.classList.toggle('on',b.dataset.k===k));draw()};ps.forEach(b=>b.onclick=()=>col(b.dataset.k));if(/^#[abc]$/.test(location.hash))col(location.hash[1]);
+}</script></body></html>
