@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adela 的年终总结</title>
+<meta name="claude:search" content="个人年终总结网页的样子稿：一条从 2008 到 2026 的人生曲线，每年一个点，点开看那一年的总结页；下面有十二生肖照片墙，和一张标出愿望在哪些年份反复出现的表。冰蓝底色配印章红。目前文字、曲线和图片都是占位内容。">
+<style>
+:root{--ice:#EEF3F6;--paper:#FAFCFD;--ink:#16263B;--soft:#54677A;--line:#C8D5DE;--lake:#2F6C8F;--seal:#BF3B2B;
+--song:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;--hei:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--ice);color:var(--ink);font:17px/1.9 var(--hei)}
+.w{max-width:1120px;margin:0 auto;padding:0 28px}
+h1,h2,h3,p{margin:0}h1,h2,h3,.yr,.say{font-family:var(--song);font-weight:700;text-wrap:balance}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+:focus-visible{outline:3px solid var(--lake);outline-offset:4px;border-radius:4px}
+.draft{background:var(--ink);color:#fff;text-align:center;font-size:14px;padding:7px 20px;line-height:1.6}
+header{padding:64px 0 20px}
+header .row{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.2}
+header p{color:var(--soft);margin-top:14px;max-width:32em}
+nav{display:flex;gap:24px;font-size:16px}nav a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}nav a:hover{border-color:var(--seal)}
+.scroll{overflow-x:auto;margin-top:18px}
+#curve{display:block;width:100%;min-width:860px;height:auto}
+#curve .n{cursor:pointer}#curve text{font-family:var(--hei);fill:var(--soft);font-size:15px}
+#curve .n circle.d{fill:var(--paper);stroke:var(--lake);stroke-width:3;transition:r .2s}
+#curve .n:hover circle.d{r:9}#curve .on circle.d{fill:var(--seal);stroke:var(--seal);r:11}#curve .on text{fill:var(--ink);font-weight:700}
+.hint{font-size:14px;color:var(--soft)}
+#read{background:var(--paper);margin-top:36px;padding:72px 0 80px}
+.page{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:64px;align-items:start}
+.pic{position:sticky;top:24px}.pic svg{display:block;width:100%;height:auto;border-radius:6px}
+.pic small{display:block;margin-top:10px;font-size:14px;color:var(--soft)}
+.top{display:flex;align-items:center;gap:20px}.yr{font-size:84px;line-height:1;font-variant-numeric:lining-nums}
+.stamp{width:54px;height:54px;background:var(--seal);color:#fff;font:700 32px/54px var(--song);text-align:center;border-radius:7px;transform:rotate(-4deg)}
+.page h2{font-size:30px;line-height:1.45;margin:26px 0 20px}
+.say{font-size:21px;line-height:1.75;color:var(--lake);margin-bottom:24px}
+.txt p+p{margin-top:1em}.txt{max-width:34em}
+.pn{display:flex;justify-content:space-between;margin-top:52px;border-top:1px solid var(--line);padding-top:20px}
+.pn button{padding:6px 0;font-size:17px}.pn button:hover{color:var(--seal)}.pn button:disabled{opacity:.3;cursor:default}
+section.s{padding:84px 0 0}.s h2{font-size:clamp(28px,4vw,40px);line-height:1.35}.s>.w>p{color:var(--soft);margin-top:10px;max-width:36em}
+.wall{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:34px}
+.wall button{text-align:left;display:block}.wall svg{display:block;width:100%;height:auto;border-radius:6px;transition:transform .25s}.wall button:hover svg{transform:translateY(-5px)}
+.wall span{display:flex;justify-content:space-between;font-size:15px;margin-top:7px}.wall b{font-family:var(--song);color:var(--seal)}
+.wish{margin-top:30px;min-width:860px}.wish .r{display:grid;grid-template-columns:230px repeat(19,1fr);align-items:center;border-top:1px solid var(--line);padding:16px 0}
+.wish .r:last-child{border-bottom:1px solid var(--line)}.wish .h{padding:8px 0;border:0;font-size:13px;color:var(--soft);text-align:center}
+.wish strong{font:700 20px/1.5 var(--song);text-align:left}
+.wish i{display:block;width:4px;height:4px;border-radius:50%;background:var(--line);margin:auto}
+.wish button{width:16px;height:16px;border-radius:50%;background:var(--seal);margin:auto}.wish button:hover{background:var(--ink)}
+footer{padding:90px 0 60px;color:var(--soft);font-size:15px}
+@media(max-width:820px){.w{padding:0 20px}header{padding-top:40px}nav{flex-wrap:wrap;gap:10px 20px}.page{grid-template-columns:minmax(0,1fr);gap:32px}.pic{position:static}#read{padding:44px 0}.yr{font-size:66px}.wall{grid-template-columns:repeat(3,1fr);gap:12px}section.s{padding-top:60px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<div class="draft">样子稿：文字、曲线高低、图片都是占位，等你的原文和照片来换</div>
+<header id="top"><div class="w"><div class="row"><div><h1>Adela 的年终总结</h1><p>从 2008 年写到 2026 年，每年一篇。点曲线上的任意一年，打开那一年的自己。</p></div>
+<nav aria-label="页面导航"><a href="#read">每一年</a><a href="#wall">生肖墙</a><a href="#same">一直没变的我</a></nav></div>
+<div class="scroll"><svg id="curve" viewBox="0 0 1120 330" role="group" aria-label="人生曲线，每年一个点"></svg></div></div></header>
+<main>
+<div id="read"><div class="w"><article class="page" aria-live="polite"><div class="pic" id="pic"></div><div>
+<div class="top"><span class="yr" id="yr"></span><span class="stamp" id="st"></span></div>
+<h2 id="tt"></h2><p class="say" id="say"></p><div class="txt" id="txt"></div></div></article>
+<div class="pn"><button id="prev"></button><button id="next"></button></div></div></div>
+<section class="s" id="wall"><div class="w"><h2>十二生肖墙</h2><p>每年元旦一张自拍，和当年的属相拼在一起。这里先按 2016 年开始排，点一张就回到那一年。</p><div class="wall" id="tiles"></div></div></section>
+<section class="s" id="same"><div class="w"><h2>一直没变的我</h2><p>哪些愿望，隔几年就会再写一次？红点是写到它的那一年，点开看原话。</p><div class="scroll"><div class="wish" id="wish"></div></div></div></section>
+</main>
+<footer><div class="w">原文一字不改。照片原样使用。</div></footer>
+<script>
+/* ===== 以后只改这里：每年的标题、一句话、正文、曲线高低 ===== */
+const Z='鼠牛虎兔龙蛇马羊猴鸡狗猪';
+const LEVEL=[1,1.6,2.4,1.4,-.6,-1.8,-.4,1.2,2.6,2,.4,1.5,-.8,.3,1.9,3,2.2,2.6,1.2];
+const SPECIAL={
+2008:{t:'第一篇，还在找',s:'“原文找到以后，第一句话放在这里。”',p:['2008 年的原文暂时没有找到，可能留在当年的校内网。','如果最后找不到，这里会放一篇今天写的《回忆 2008》，并注明是后来写的。']},
+2009:{t:'第二篇，也在找',s:'“原文找到以后，第一句话放在这里。”',p:['2009 年的原文暂时没有找到。','找到之前，这一页先留着位置。']},
+2026:{t:'等 1 月 1 日亲笔写',s:'“这一年，我成为了一个____的人。”',p:['这一页留给 2027 年元旦那天的你。','正文下面可以接上那条 2026 年的连续心跳曲线。']}};
+const WISH=[['愿望 A（用你的原话）',[2008,2011,2015,2019,2023,2026]],['愿望 B（用你的原话）',[2010,2013,2014,2020,2025,2026]],['愿望 C（用你的原话）',[2009,2016,2017,2022,2026]]];
+/* ===== 改到这里为止 ===== */
+const Y=[...Array(19)].map((_,i)=>{const y=2008+i,d=SPECIAL[y]||{t:`${y} 年总结的标题`,s:'“从那一年的原文里，挑一句最像你的话。”',p:[`这里放你 ${y} 年写的原文，一字不改。那一年去了哪里，遇见了谁，为什么高兴，为什么难过，都照当时的样子留下来。`,'第二段占位文字。文章长也没有关系，这一栏会跟着变长。','最后一段占位文字。很多人会在这里写下一年的愿望，把它们连起来，就是最下面那一栏。']};return{y,z:Z[(y-2008)%12],v:LEVEL[i],...d}});
+const $=i=>document.getElementById(i);
+const P=[['#20344F','#8FA9BF','#E9C9A5'],['#3B6E8F','#BFD9E4','#F7F2E4'],['#5B4B72','#D59A93','#F8DDB6'],['#17324A','#3E7C8C','#BFE0D6'],['#7A93A8','#D7E3EA','#FFFFFF'],['#2B3E63','#7C83B4','#F1B9A6']];
+function scene(y,w,h){let s=y*7919%2147483647;const r=()=>(s=s*48271%2147483647)/2147483647;for(let i=0;i<5;i++)r();
+ const p=P[(y*5+(y>>2))%6],id='g'+y+w+Math.random().toString(36).slice(2,6);let o=`<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${p[0]}"/><stop offset=".6" stop-color="${p[1]}"/><stop offset="1" stop-color="${p[2]}"/></linearGradient></defs><rect width="${w}" height="${h}" fill="url(#${id})"/>`;
+ for(let i=0;i<46;i++)o+=`<circle cx="${(r()*w).toFixed(1)}" cy="${(r()*h*.5).toFixed(1)}" r="${(.5+r()*1.5).toFixed(1)}" fill="#fff" opacity="${(.25+r()*.6).toFixed(2)}"/>`;
+ o+=`<circle cx="${(w*(.2+r()*.6)).toFixed(0)}" cy="${(h*(.2+r()*.2)).toFixed(0)}" r="${(w*.055).toFixed(0)}" fill="#FFF6E3" opacity=".92"/>`;
+ for(let k=0;k<4;k++){let b=h*(.52+k*.12),a=h*(.15-k*.025),d=`M0,${h} L0,${b.toFixed(0)}`;const n=7+k*2;for(let i=0;i<=n;i++)d+=` L${(w*i/n).toFixed(0)},${(b-(i%2?1:-.2)*a*(.45+r()*.75)).toFixed(0)}`;o+=`<path d="${d} L${w},${h} Z" fill="${['#7F9DB3','#567A94','#33566F','#16263B'][k]}" opacity="${[.6,.75,.88,1][k]}"/>`}
+ return o}
+function art(y,z,w,h){if(y<2016)return`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${y} 年占位风景图">${scene(y,w,h)}</svg>`;
+ const m=w*.62,c=m/2;return`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${y} 年自拍与${z}的拼图占位"><svg width="${m}" height="${h}" viewBox="0 0 ${m} ${h}">${scene(y,m,h)}<g fill="#F4E9DF"><circle cx="${c}" cy="${h-m*.64}" r="${m*.18}"/><path d="M${c-m*.36},${h} C${c-m*.34},${h-m*.56} ${c+m*.34},${h-m*.56} ${c+m*.36},${h} Z"/></g></svg><rect x="${m}" width="${w-m}" height="${h}" fill="#BF3B2B"/><text x="${m+(w-m)/2}" y="${h/2}" text-anchor="middle" dominant-baseline="central" font-family="Songti SC,STSong,SimSun,serif" font-weight="700" font-size="${w*.27}" fill="#FFF3E6">${z}</text></svg>`}
+const cx=i=>40+i*1040/18,cy=v=>150-v*36,pt=Y.map((d,i)=>[cx(i),cy(d.v)]);
+let dd=`M${pt[0]}`;for(let i=0;i<18;i++){const a=pt[Math.max(0,i-1)],b=pt[i],c=pt[i+1],e=pt[Math.min(18,i+2)];dd+=` C${b[0]+(c[0]-a[0])/6},${b[1]+(c[1]-a[1])/6} ${c[0]-(e[0]-b[0])/6},${c[1]-(e[1]-b[1])/6} ${c}`}
+$('curve').innerHTML=`<line x1="40" x2="1080" y1="150" y2="150" stroke="#C8D5DE"/><path d="${dd}" fill="none" stroke="#2F6C8F" stroke-width="4" stroke-linecap="round"/>`+Y.map((d,i)=>`<g class="n" id="n${d.y}" tabindex="0" role="button" aria-label="打开 ${d.y} 年"><rect x="${cx(i)-28}" y="10" width="56" height="310" fill="transparent"/><circle class="d" cx="${cx(i)}" cy="${cy(d.v)}" r="7"/><text x="${cx(i)}" y="278" text-anchor="middle">${d.y}</text><text x="${cx(i)}" y="304" text-anchor="middle">${d.z}</text></g>`).join('');
+let cur=2016;
+function show(y,go){if(y<2008||y>2026)return;cur=y;const d=Y[y-2008];document.querySelectorAll('#curve .n').forEach(n=>{const on=n.id==='n'+y;n.classList.toggle('on',on);n.setAttribute('aria-pressed',on)});
+ $('yr').textContent=y;$('st').textContent=d.z;$('tt').textContent=d.t;$('say').textContent=d.s;$('txt').innerHTML=d.p.map(x=>`<p>${x}</p>`).join('');
+ $('pic').innerHTML=art(y,d.z,560,640)+`<small>${y<2016?'占位风景图，可以换成那一年的照片':'占位图：左边放元旦自拍，右边放当年属相'}</small>`;
+ $('prev').textContent=y>2008?`← ${y-1}`:'最早的一年';$('prev').disabled=y===2008;$('next').textContent=y<2026?`${y+1} →`:'最近的一年';$('next').disabled=y===2026;
+ if(go){try{history.replaceState(null,'','#'+y)}catch(e){}$('read').scrollIntoView()}}
+document.querySelectorAll('#curve .n').forEach(n=>{const f=()=>show(+n.id.slice(1),1);n.onclick=f;n.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}}});
+$('prev').onclick=()=>show(cur-1,1);$('next').onclick=()=>show(cur+1,1);
+addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+$('tiles').innerHTML=[...Array(12)].map((_,i)=>{const y=2016+i,z=Z[(y-2008)%12];return`<button data-y="${y}" ${y>2026?'disabled style="cursor:default"':''}>${art(y,z,300,300)}<span>${y}${y>2026?'，元旦拍':''}<b>${z}</b></span></button>`}).join('');
+$('wish').innerHTML=`<div class="r h"><span></span>${Y.map(d=>`<span>${String(d.y).slice(2)}</span>`).join('')}</div>`+WISH.map(([n,a])=>`<div class="r"><strong>${n}</strong>${Y.map(d=>a.includes(d.y)?`<button data-y="${d.y}" aria-label="${n}，${d.y} 年"></button>`:'<i></i>').join('')}</div>`).join('');
+document.querySelectorAll('[data-y]').forEach(b=>b.onclick=()=>show(+b.dataset.y,1));
+const h0=+location.hash.slice(1);show(h0>=2008&&h0<=2026?h0:2016);
+</script></body></html>
